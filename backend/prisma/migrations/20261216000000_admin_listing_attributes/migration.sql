@@ -1,0 +1,3 @@
+ALTER TABLE "User" ADD COLUMN "role" TEXT NOT NULL DEFAULT 'USER', ADD COLUMN "blocked" BOOLEAN NOT NULL DEFAULT false;
+ALTER TABLE "Listing" ADD COLUMN "attributes" JSONB NOT NULL DEFAULT '{}', ADD COLUMN "dealType" TEXT NOT NULL DEFAULT 'SALE';
+CREATE INDEX "User_role_blocked_idx" ON "User"("role", "blocked");

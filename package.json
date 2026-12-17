@@ -1,0 +1,13 @@
+{
+  "name": "local-marketplace",
+  "private": true,
+  "description": "Local Market — геолокациялық сауда алаңы (монорепозиторий: frontend + backend)",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "db:up": "docker compose up -d marketplace-postgres",
+    "db:setup": "npm --prefix backend run db:setup",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix backend run build && npm --prefix frontend run build"
+  }
+}

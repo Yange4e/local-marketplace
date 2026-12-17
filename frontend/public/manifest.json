@@ -1,0 +1,17 @@
+{
+  "name": "Local Market — геолокациялық сауда алаңы",
+  "short_name": "Local Market",
+  "description": "Жақын маңдағы тауарларды сатып алу және сату",
+  "lang": "kk",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F4F9FC",
+  "theme_color": "#F4F9FC",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

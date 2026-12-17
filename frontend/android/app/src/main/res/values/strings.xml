@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Local Market</string>
+    <string name="title_activity_main">Local Market</string>
+    <string name="package_name">kz.local.marketplace</string>
+    <string name="custom_url_scheme">kz.local.marketplace</string>
+</resources>
